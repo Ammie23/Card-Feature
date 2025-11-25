@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: whitesmoke;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+main{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 3rem;
+}
+
+p{
+    font-size: 12px;
+}
+
+header h3{
+    font-weight: lighter;
+    color:  hsl(212, 6%, 44%);
+}
+
+header h2{
+    color:  hsl(234, 12%, 34%);
+
+}
+
+h4, p{
+    padding: 5px;
+}
+
+.card-container{
+    margin: 8rem;
+}
+
+.cards{
+    display: flex;
+    margin-left: 3rem;
+}
+
+.card-img{
+    width: 45px;
+    position: relative;
+    left: 12rem;
+    top: 1.7rem;
+}
+
+.card-1, .card-2, .card-3, .card-4{
+    border-radius: 5px;
+    background-color: hsl(0, 0%, 100%);
+    margin: 1rem;
+    width: 250px;
+    height: 150px;
+    padding: 10px;
+    text-align: left;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+}
+
+.card-1{
+   border-top: 4px solid cyan;
+}
+
+.card-2{
+   border-top: 4px solid red;
+}
+
+.card-3{
+   border-top: 4px solid orange;
+  
+}
+
+.card-4{
+   border-top: 4px solid blue;
+}
+
+.card-2-3{
+    display: block;
+    margin-top: -4rem;
+}
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin: 0;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+    text-decoration: none;
+}
